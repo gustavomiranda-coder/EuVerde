@@ -16,7 +16,7 @@ O EuVerde é feito para qualquer pessoa ou empresa que queira dar um destino sus
 - **Empresas com excedentes:** querem descartar resíduos de forma sustentável e gerar visibilidade positiva.  
 
 **Campanha de marketing sugerida:**  
-“Dê nova vida ao que você não usa mais. Faça parte da economia circular e transforme resíduos em oportunidades!”
+“Transforme o que você não usa mais em oportunidades para você e para o planeta. O que você não precisa pode ser o que outra pessoa precisa. Participe da economia circular. Doe, troque, recicle e conecte-se com outras pessoas interessadas em aproveitar melhor o que já existe. Reaproveite seus itens de forma consciente e faça a diferença onde você vive.”
 
 ## Como funciona
 
