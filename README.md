@@ -17,7 +17,7 @@ O EuVerde é feito para qualquer pessoa ou empresa que queira dar um destino sus
 
 **Campanha de marketing:**  
 
-“Transforme o que você não usa mais em oportunidades para você e para o planeta. O que você não precisa pode ser o que outra pessoa precisa. Participe da economia circular. Doe, troque, recicle e conecte-se com outras pessoas interessadas em aproveitar melhor o que já existe. Reaproveite seus itens de forma consciente e faça a diferença onde você vive.”
+“Transforme o que você não usa mais em oportunidades para você e para o planeta. O que você não precisa pode ser o que outra pessoa precisa — participe da economia circular. Doe, troque, recicle e conecte-se com outras pessoas interessadas em aproveitar melhor o que já existe. Reaproveite seus itens de forma consciente e faça a diferença onde você vive.”
 
 ## Como funciona
 
