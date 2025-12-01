@@ -1,5 +1,4 @@
-# EuVerde
-Marketplace sustentável em microsserviços com Java Spring Boot e MySQL. O EuVerde conecta pessoas e empresas para reutilizar materiais, com matching inteligente, chat, gamificação e arquitetura focada em escalabilidade, resiliência, mensageria, CI/CD e deploy em AWS.
+
 # EuVerde
 
 **EuVerde** é um marketplace sustentável onde pessoas e empresas anunciam itens que iriam virar lixo, mas que ainda podem ser reutilizados, reaproveitados ou reciclados.  
