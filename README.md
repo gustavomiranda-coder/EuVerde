@@ -9,7 +9,7 @@ Um marketplace inspirado na lógica da OLX, mas 100% voltado para a **economia c
 ## Como funciona
 
 ### Cadastro simples
-O usuário cria um perfil rapidinho e informa o que descarta ou procura. Perfis especiais também podem ser criados por empresas, cooperativas e recicladores.
+O usuário monta um perfil simples e diz o que está descartando ou buscando. Empresas, cooperativas e recicladores também podem criar perfis próprios para anunciar, coletar materiais ou oferecer serviços
 
 ### Criar anúncio
 O usuário tira foto do item, faz uma descrição, escolhe a categoria sustentável e informa localização e disponibilidade.
