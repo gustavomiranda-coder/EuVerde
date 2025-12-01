@@ -4,12 +4,24 @@ EuVerde é um marketplace sustentável onde pessoas e empresas anunciam itens qu
 
 ## O que é o EuVerde
 
-Um marketplace inspirado na lógica da OLX, mas 100% voltado para a **economia circular**. Aqui, qualquer item que ainda tenha utilidade pode ganhar outra chance. Móveis usados, eletrônicos para conserto, roupas, sobras de reforma, embalagens, sucata limpa e muito mais.
+Um marketplace inspirado na lógica da OLX, só que totalmente focado na economia circular. Aqui, qualquer item que ainda tenha utilidade pode ganhar outra chance. Móveis usados, eletrônicos para conserto, roupas, sobras de reforma, embalagens, sucata limpa e muito mais.
+
+## Para quem é o EuVerde
+
+O EuVerde é feito para qualquer pessoa ou empresa que queira dar um destino sustentável aos itens que não usa mais:
+
+- **Cidadãos conscientes:** querem se desfazer de objetos sem gerar lixo, economizar e contribuir para o planeta.  
+- **Pequenos negócios e artesãos:** transformam resíduos em produtos novos (“lixo em luxo”) e buscam clientes ou materiais para seus trabalhos.  
+- **Cooperativas e recicladores:** precisam de acesso a materiais específicos para reaproveitamento ou revenda.  
+- **Empresas com excedentes:** querem descartar resíduos de forma sustentável e gerar visibilidade positiva.  
+
+**Campanha de marketing sugerida:**  
+“Dê nova vida ao que você não usa mais. Faça parte da economia circular e transforme resíduos em oportunidades!”
 
 ## Como funciona
 
 ### Cadastro simples
-O usuário monta um perfil simples e diz o que está descartando ou buscando. Empresas, cooperativas e recicladores também podem criar perfis próprios para anunciar, coletar materiais ou oferecer serviços
+O usuário cria um perfil rapidinho e informa o que descarta ou procura. Perfis especiais também podem ser criados por empresas, cooperativas e recicladores.
 
 ### Criar anúncio
 O usuário tira foto do item, faz uma descrição, escolhe a categoria sustentável e informa localização e disponibilidade.
