@@ -81,3 +81,9 @@
 | `business-service` | Perfis profissionais e vitrines premium. |
 | `payment-service` | Assinaturas, comissões e destaques. |
 | `notification-service` | Alertas, lembretes e notificações personalizadas. |
+---
+
+## 🚧 Status
+Em desenvolvimento
+
+O projeto encontra-se em fase de construção e validação do MVP.
